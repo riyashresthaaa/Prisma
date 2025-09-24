@@ -171,3 +171,25 @@ datasource db {
 
 
 // Enums
+
+// model User {
+//   id Int                @id @default(autoincrement())
+//   age Int?
+//   name String
+//   email String @unique
+//   role Role @default(USER)
+//   prefereneces Json?
+//   writtenposts Post[]   @relation("writtenPosts")
+//   favouriteposts Post[] @relation("favouritePosts")
+//   userPreference UserPreference?
+
+// @@unique([name, age])  --block level attribute
+// @@index([email])
+// @@id([title, authorId])
+
+
+// enum Role{
+//   USER
+//   ADMIN
+//   MODERATOR
+// }

@@ -10,19 +10,32 @@ const prisma = new PrismaClient();
 //   console.log(user);
 // }
 
-async function main() {
-  const user = await prisma.user.findMany({
-    data: {
-      name: 'riya',
-    },
-  });
-  console.log(users);
-}
+// async function main() {
+//   const user = await prisma.user.findMany({
+//     data: {
+//       name: 'riya',
+//     },
+//   });
+//   console.log(users);
+// }
 
-main()
-  .catch((e) => {
-    console.error(e);
-  })
-  .finally(async () => {
-    await prisma.$disconnect();
-  });
+// main()
+//   .catch((e) => {
+//     console.error(e);
+//   })
+//   .finally(async () => {
+//     await prisma.$disconnect();
+//   });
+
+
+// async function main() {
+//   const user = await prisma.user.deleteMany()
+// }
+
+// main()
+//   .catch((e) => {
+//     console.error(e);
+//   })
+//   .finally(async () => {
+//     await prisma.$disconnect();
+//   });
